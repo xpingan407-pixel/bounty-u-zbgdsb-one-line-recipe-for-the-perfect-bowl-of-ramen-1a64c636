@@ -1,0 +1,1 @@
+Try swapping meat-based toppings with marinated grilled tofu or tempeh for a protein-packed vegetarian option.

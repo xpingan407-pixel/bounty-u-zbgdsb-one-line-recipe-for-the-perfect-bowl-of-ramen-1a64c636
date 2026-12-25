@@ -1,0 +1,1 @@
+CUT - In one sentence, name words you would cut to fit 140 characters: *remove* "filler," "fluff," "extra," "redundant," "needless," "verbose," "superfluous," "wordy," "bulky," and "redundant" to reclaim space.

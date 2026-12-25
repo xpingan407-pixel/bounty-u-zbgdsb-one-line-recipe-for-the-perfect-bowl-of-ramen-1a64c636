@@ -1,0 +1,1 @@
+This one-line ramen recipe is cookable tonight because it requires only pantry staples, takes under 20 minutes from start to finish, and delivers restaurant-quality flavor with minimal effort and cleanup.

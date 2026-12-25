@@ -1,0 +1,1 @@
+Toast the miso paste briefly in the pot before adding liquid to deepen its nutty flavor and prevent it from clumping when dissolved.
